@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy information for Ringside, a personal Wear OS and Android companion app.">
+  <title>Ringside Privacy Notice</title>
+  <style>
+    :root { color-scheme: light dark; font: 17px/1.65 system-ui, sans-serif; }
+    body { max-width: 48rem; margin: 3rem auto; padding: 0 1.25rem; }
+    h1, h2 { line-height: 1.2; }
+    a { color: #087f72; }
+    .date { opacity: .75; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ringside Privacy Notice</h1>
+    <p class="date">Effective 29 December 2026</p>
+    <p>Ringside is a personal Android and Wear OS app. This notice describes the app as currently built. It is an independent project and is not operated by Oura, Google, Samsung or Hevy.</p>
+
+    <h2>Information Ringside handles</h2>
+    <ul>
+      <li><strong>Oura account and metrics:</strong> If you connect an Oura account, the phone app uses the client ID and secret you enter, plus OAuth access and refresh tokens, to request the Oura data you authorize. It can handle daily readiness, sleep, activity, steps, stress, resilience, blood oxygen and heart-rate data. Credentials and tokens are encrypted using Android Keystore on the phone. Retrieved scores are cached on the phone and sent to the paired watch for display.</li>
+      <li><strong>Workouts:</strong> When you record a workout, the watch can collect its activity type and timing, heart rate, distance and calories when the watch provides them. Ringside may use the watch's location permission during an outdoor workout to enable GPS distance. It stores a total distance, not a GPS route. Saved workouts transfer to the phone and are stored there.</li>
+      <li><strong>Health Connect:</strong> If you grant permission, Ringside writes saved workout sessions, and available heart rate, distance and calorie information, to Health Connect. Ringside does not read data from Health Connect. Any sharing from Health Connect to Oura is controlled separately in Health Connect and Oura.</li>
+      <li><strong>Gym routines and Hevy imports:</strong> Routines and gym history are stored in the phone app. A Hevy workout export you choose to import is processed on the phone. Android system backup is configured to include the gym data file; the Oura credentials are excluded.</li>
+    </ul>
+
+    <h2>Where information goes</h2>
+    <p>Ringside has no developer-operated account or data server. When you connect Oura, the phone communicates directly with Oura's sign-in and API services. Phone/watch data is transferred using the Wear OS Data Layer. Workout data is sent to Health Connect only when you grant the relevant permission. These third-party services process data under their own terms and privacy notices.</p>
+    <p>The policy pages are hosted by GitHub Pages. GitHub may process ordinary website request and security information under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement">GitHub's Privacy Statement</a>. The pages do not include analytics or advertising scripts.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Oura credentials, tokens and cached Oura metrics remain in the app's private storage on your phone until you disconnect, clear the app's data or uninstall it. Disconnecting clears the app's Oura tokens and cached scores and updates the watch's score snapshot. Saved workout and gym history are separate and remain until app data is cleared or the app is uninstalled; workout records already written to Health Connect remain there until you remove them in Health Connect. Android backup settings may retain the gym data file in your device backup.</p>
+    <p>You can also revoke Ringside's access from your Oura account. Removing a copy from Ringside does not remove records from Oura or Health Connect.</p>
+
+    <h2>Security and choices</h2>
+    <p>Oura OAuth credentials and tokens are encrypted with a key held by Android Keystore. Other app data is kept in the app's private storage, but no method of storage or transfer can be guaranteed completely secure. You choose whether to connect Oura, grant workout permissions, use Health Connect or import a Hevy file.</p>
+
+    <h2>Children and changes</h2>
+    <p>Ringside is a personal project and is not designed as a service for children. This notice may be updated if the app's data handling changes. The effective date above will be changed when it does.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this notice, use the <a href="https://github.com/ttfnrob/ringside-pages/issues">repository issue page</a>. Please do not post health information, OAuth credentials or other sensitive personal data in a public issue.</p>
+  </main>
+</body>
+</html>
